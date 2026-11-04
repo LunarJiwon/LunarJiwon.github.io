@@ -47,7 +47,7 @@ export const projects = [
       { value: '167명', label: '사전 설문 참여' },
       { value: '3번', label: '잠금 방식 재설계' },
     ],
-    retrospective: 'TODO: 회고 (직접 작성)',
+    retrospective: '보관함 제작과 앱 개발을 동시에 진행하다 보니, 앱이 완성되기 전에 보관함을 먼저 만들게 되어 여러 번 재설계하게 됐습니다. 앞으로는 하드웨어와 소프트웨어를 동시에 개발할 때, 어느 쪽이 먼저 완성돼야 하는지 계획을 세워 진행해야겠다고 느꼈습니다.',
     media: [
       { type: 'video', src: '/media/projects/tablet-demo.mp4', poster: '/media/projects/tablet-poster.jpg', caption: '대여 시연' },
       { type: 'image', src: '/media/projects/tablet-box.jpg', caption: '지문 인증 보관함' },
