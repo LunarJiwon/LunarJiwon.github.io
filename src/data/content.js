@@ -271,12 +271,11 @@ export const story = [
     points: [
       '영남이공대 사이버보안과 재학',
       '대학생 협업 플랫폼 \'나루나\'로 대구경북 창업 아이디어 경진대회 4위',
-      '화이트햇스쿨 4기 활동',
-      'LLM 모델 크기와 프롬프트 인젝션 연구, WISA 2026 발표',
+      '화이트햇스쿨 4기 수료',
+      '모두의 창업 2기 1라운드 통과',
       '모교에서 인공지능, 사이버보안, 아두이노 강의',
     ],
     body: '배운 것을 다시 나누는 일은 지금도 이어지고 있습니다.',
-    images: [{ src: '/media/story/08-now.jpg', caption: 'WISA 2026 포스터 발표' }],
   },
 ]
 export const storyEnd = '실패는 일상이였지만, 매번 새로운 도전을 시작했습니다.'
@@ -290,11 +289,10 @@ export const timeline = [
   { emoji: '📜', year: '2023', title: '정보처리기능사 취득', desc: '' },
   { emoji: '📱', year: '2023', title: '교내 태블릿 대여 시스템', desc: '대표 프로젝트 참고' },
   { emoji: '🛡️', year: '2025', title: '현대오토에버 화이트해커 양성교육 수료', desc: '내부 화이트해커 경진대회 3위' },
-  // { emoji: '🧠', year: '2026', title: 'LLM 모델 크기별 프롬프트 인젝션 취약도 연구', desc: 'TODO: AI에게 맡긴 부분과 직접 판단한 부분을 구분해서 작성' },
   { emoji: '☁️', year: '2026', title: 'AWS Solutions Architect – Associate 취득', desc: '' },
-  { emoji: '🎩', year: '2026', title: '화이트햇스쿨 4기', desc: '현재 활동 중' },
+  { emoji: '🎩', year: '2026', title: '화이트햇스쿨 4기 수료', desc: '' },
   { emoji: '🚀', year: '2026', title: '대구경북 창업 아이디어 경진대회 4위', desc: "대학생 프로젝트 커뮤니티 '나루나'" },
-  { emoji: '🌱', year: '2026', title: '모두의 창업 2기 1라운드 진출', desc: '현재 활동 중' },
+  { emoji: '🌱', year: '2026', title: '모두의 창업 2기 1라운드 통과', desc: '' },
 ]
 
 export const awards = [
