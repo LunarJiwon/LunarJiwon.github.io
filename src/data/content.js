@@ -138,6 +138,35 @@ export const projects = [
       { label: '백엔드 GitHub', url: 'https://github.com/LunarJiwon/Daeyoung-festival-backend' },
     ],
   },
+  {
+    id: 'daol',
+    emoji: '⛏️',
+    period: '2025 · 고등학교 2학년',
+    title: '다올서버 마인크래프트 플러그인',
+    summary: '자바판과 베드락판 유저가 함께 노는 마인크래프트 서버의 경제, 부동산, 커뮤니티 기능을 담은 서버 핵심 플러그인',
+    stack: ['Kotlin', 'Paper API', 'Floodgate', 'GeyserMC', 'Maven', 'Discord Webhook'],
+    role: '1인 개발. 플러그인 설계와 구현을 맡고, 서버 운영을 마친 뒤 소스 코드를 오픈소스로 공개했습니다.',
+    problem:
+      '다올서버는 PC(자바판)와 모바일(베드락판) 유저가 함께 접속하는 서버였습니다. 서버에 맞는 경제와 부동산, 칭호 기능이 필요했고, 두 플랫폼은 메뉴를 보여 주는 방식이 달라 같은 기능도 따로 처리해야 했습니다.',
+    attempts: [
+      '처음 만든 플러그인은 클래스 하나에 기능을 몰아넣어 코드 리뷰에서 지적받음 → 기능별 Manager로 나누고 추상 클래스로 공통 흐름 정리',
+      '같은 기능에 자바판, 베드락판 분기가 곳곳에 생김 → PlatformTaskProcess 인터페이스로 플랫폼별 동작을 한 곳에서 나눔',
+      '상점 홀로그램의 아이템이 베드락판에서 보이지 않음 → GeyserMC를 포크해 직접 고쳐서 해결',
+    ],
+    solution:
+      'Kotlin과 Paper API로 서버 핵심 플러그인 ServerCore를 만들었습니다. 경제와 상점, 부동산, 워프, 텔레포트 요청, 칭호, 확성기, 경고와 채팅 금지, 점검 모드 등 15개 명령어를 기능별 Manager로 나눠 구현했고, 베드락 유저에게는 Floodgate 폼으로 메뉴를 보여 줬습니다. 서버 소식은 직접 만든 DiscordWebhook 라이브러리로 디스코드에 보내고, 화이트리스트 정보는 내장 HTTP API로 제공했습니다.',
+    results: [
+      { value: '15개', label: '서버 명령어' },
+      { value: '8,300줄', label: 'Kotlin 코드' },
+    ],
+    retrospective:
+      '혼나면서 배운 인터페이스와 추상화를 실제 서버 코드에 적용해 본 프로젝트입니다. 플랫폼마다 다르게 움직여야 하는 기능을 인터페이스 하나로 나누면서, 설계가 왜 필요한지 몸으로 이해했습니다.',
+    media: [],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/LunarJiwon/Daol-Server-OepnSourceProject' },
+      { label: '수정한 GeyserMC', url: 'https://github.com/LunarJiwon/Geyser' },
+    ],
+  },
 ]
 
 // 이야기: 코딩을 시작한 이유부터 지금까지, 한 화면에 한 장면씩

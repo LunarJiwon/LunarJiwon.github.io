@@ -26,7 +26,7 @@ const tints = ['var(--surface-3)', 'var(--sky-soft)', 'var(--lilac-soft)', 'var(
         <p>카드를 누르면 어떤 문제로, 어떻게 해결했는지 확인할 수 있어요.</p>
       </div>
 
-      <ul class="cards">
+      <ul class="cards" :style="{ '--n': projects.length }">
         <li v-for="(p, i) in projects" :key="p.id" data-reveal :style="{ '--i': i }">
           <button
             type="button"
@@ -54,7 +54,8 @@ const tints = ['var(--surface-3)', 'var(--sky-soft)', 'var(--lilac-soft)', 'var(
 </template>
 
 <style scoped>
-.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); }
+/* 큰 화면에서는 프로젝트 수만큼 한 줄에 놓습니다. */
+.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); gap: var(--space-4); }
 .pcard {
   width: 100%; height: 100%; display: grid; align-content: start; gap: var(--space-3); text-align: left;
   padding: var(--space-5); border: 2px solid transparent; border-radius: var(--radius); background: var(--surface);
@@ -74,6 +75,7 @@ const tints = ['var(--surface-3)', 'var(--sky-soft)', 'var(--lilac-soft)', 'var(
 .case-leave-active { transition: opacity 0.2s var(--ease), transform 0.2s var(--ease); }
 .case-enter-from { opacity: 0; transform: translateY(24px) scale(0.98); }
 .case-leave-to { opacity: 0; transform: translateY(-8px); }
+@media (max-width: 1100px) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 960px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .pcard { padding: var(--space-4); } .icon { width: 52px; height: 52px; font-size: 28px; } .t { font-size: 16px; } }
 </style>
